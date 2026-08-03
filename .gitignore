@@ -1,0 +1,17 @@
+# Maven build output - never commit this, it's regenerated from source every time
+target/
+
+# IDE-specific files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
